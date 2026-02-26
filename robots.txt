@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Point to your sitemap location
+Sitemap: https://fitlistksa.com/sitemap.xml
